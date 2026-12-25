@@ -10,7 +10,7 @@ I build production web applications and practical AI systems, from responsive Ne
 
 
 
-[Portfolio](https://my-portfolio-livid-alpha-76.vercel.app) · [LinkedIn](https://linkedin.com/in/arnav-raj-111z) · [GitHub](https://github.com/arnav20719) · [CareerSathi](https://careersathhi.com/) · [Shiksha Chat demo](https://shiksha-chat.vercel.app/)
+[Portfolio](https://my-portfolio-livid-alpha-76.vercel.app) · [LinkedIn](https://linkedin.com/in/arnav-raj-111z) · [GitHub](https://github.com/arnav20719) · [CareerSathi](https://careersathhi.com/) · [Shiksha Chat demo](https://shiksha-chat.vercel.app/) · [Download CV (PDF)](https://github.com/arnav20719/arnav20719/blob/main/Arnavfullstackresume.pdf)
 
 
 
@@ -74,12 +74,4 @@ A Next.js, React, and TypeScript portfolio presenting my full-stack and applied 
 
 
 
-- [Prompt Engineering for Developers: Master AI Prompting & Automation](https://www.udemy.com/certificate/UC-0416a114-93ea-4c5e-8481-b7357b29131a/) — Udemy, 2026
-- 
-- [The Complete Full-Stack Web Development Bootcamp](https://www.udemy.com/certificate/UC-029a39af-db11-428b-bfed-98eb81c71d46/) — Udemy, 2026
-- 
-- [The Complete Data Structures with Python](https://www.udemy.com/certificate/UC-919160b1-2ab3-4615-8cee-dca086b42620/) — Udemy
-- 
-- [AWS Cloud Virtual Internshi
-
-
+- [Prompt Engi
